@@ -1,0 +1,5 @@
+{
+  "name": "Cleaned learning path of MSLearn Links - MS Fabric ",
+  "description": "A specialized tool to scrape, consolidate, and enhance Microsoft Learn modules into single PDFs for NotebookLM input.",
+  "requestFramePermissions": []
+}
